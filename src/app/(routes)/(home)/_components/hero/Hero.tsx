@@ -25,8 +25,8 @@ const Hero = () => {
       >
         <CarouselContent className="!p-0">
           {cars.map((car) => (
-            <CarouselItem className=" md:basis-1/2 border-none">
-              <ProductCard key={car.id} data={car} showFeaturedBadge={true} />
+            <CarouselItem key={car.id} className=" md:basis-1/2 border-none ">
+              <ProductCard  data={car} showFeaturedBadge={true} />
             </CarouselItem>
           ))}
         </CarouselContent>
